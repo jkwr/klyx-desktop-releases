@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Deprecated / reference only.** This repository is not part of the active KLYX product architecture. The current KLYX mobile product and marketing surface are maintained separately. Do not add new product work here or treat this repository as a source of current product requirements.
+
 # KLYX Desktop Releases
 
 This repository hosts the public release artifacts for **KLYX Desktop** — the Windows and macOS installers and auto-update manifests (`latest.yml` / `latest-mac.yml`).
